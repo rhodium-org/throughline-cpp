@@ -13,6 +13,23 @@ It is one of a family of **orthogonal** language and concern sources: compose it
 alongside a concern source (e.g. `throughline-backend`) so a project's C++ code is
 grounded in both at once.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking a rule:** find its section (`attrs.source_ref`) in [Google C++ Style
+  Guide](https://google.github.io/styleguide/cppguide.html).
+- **Sharing your copy:** the rule text comes from Google's guide, under CC BY 3.0. Keep
+  the attribution in [NOTICE](NOTICE).
+
 ## Status
 
 <!-- tl:count type == 'user_requirement' -->
